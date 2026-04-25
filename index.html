@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio </title>
+    <meta name="description" content="Portfolio d'Issouf Diarra, Frontend Developer Student passionné de web design et JavaScript." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                DEFAULT: "hsl(217 91% 55%)",
+                foreground: "hsl(0 0% 100%)",
+                glow: "hsl(210 100% 70%)",
+              },
+              foreground: "hsl(222 47% 11%)",
+              muted: { foreground: "hsl(215 16% 47%)" },
+            },
+            fontFamily: {
+              sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .hero-bg {
+        background:
+          radial-gradient(ellipse at top, hsl(217 91% 55% / 0.18), transparent 60%),
+          linear-gradient(180deg, #ffffff, hsl(210 60% 97%));
+      }
+      .shadow-brand {
+        box-shadow: 0 20px 50px -15px hsl(217 91% 55% / 0.45);
+      }
+      .shadow-brand-hover:hover {
+        box-shadow: 0 25px 60px -15px hsl(217 91% 55% / 0.6);
+      }
+    </style>
+  </head>
+
+  <body>
+    <main class="hero-bg relative flex min-h-screen items-center justify-center overflow-hidden px-6">
+      <!-- Decorative blurred orbs -->
+      <div class="pointer-events-none absolute -top-32 -left-32 h-96 w-96 rounded-full bg-brand/30 blur-3xl"></div>
+      <div class="pointer-events-none absolute -bottom-32 -right-32 h-96 w-96 rounded-full bg-brand-glow/30 blur-3xl"></div>
+
+      <section class="relative z-10 mx-auto flex max-w-3xl flex-col items-center py-20 text-center sm:py-28">
+        <span class="mb-10 inline-flex items-center rounded-full border border-brand/20 bg-brand/5 px-5 py-2 text-sm font-medium tracking-wide text-brand">
+          Portfolio · 2026
+        </span>
+
+        <h1 class="text-5xl font-extrabold leading-[1.1] tracking-tight text-foreground sm:text-6xl md:text-7xl">
+          Issouf <span class="text-brand">Diarra</span>
+        </h1>
+
+        <p class="mt-8 max-w-xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
+          Frontend Developer Student passionate about web design and JavaScript
+        </p>
+
+        <a
+          href="#projets"
+          class="mt-14 inline-flex items-center rounded-full bg-brand px-10 py-5 text-base font-semibold tracking-wide text-brand-foreground shadow-brand shadow-brand-hover transition-all hover:scale-105 hover:bg-brand/90"
+        >
+          Voir mes projets
+          <svg xmlns="http://www.w3.org/2000/svg" class="ml-2 h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </section>
+    </main>
+  </body>
+</html>
